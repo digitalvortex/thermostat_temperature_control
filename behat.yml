@@ -1,0 +1,14 @@
+default:
+  autoload:
+    '': '%paths.base%/docs/features/bootstrap'
+  suites:
+    default:
+      paths:
+        - '%paths.base%/docs/features'
+      contexts:
+        - FeatureContext
+  formatters:
+    pretty:
+      verbose: true
+      paths: false
+      snippets: false
